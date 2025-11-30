@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Kết quả học tập</title>
+
+    <style>
+        table {
+            width: 600px;
+            border-collapse: collapse;
+            margin: auto;
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+        }
+
+        th, td {
+            border: 1px solid #D400FF; /* màu viền tím hồng giống mẫu */
+            padding: 6px 10px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 26px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* Dòng tiêu đề và dòng cuối nền xanh neon */
+        .header, .footer {
+            background-color: #33FF00; /* xanh neon giống PDF */
+            font-weight: bold;
+        }
+
+        /* Cột trong bảng căn trái giống mẫu -->
+        */
+        td:first-child {
+            text-align: left;
+        }
+
+        th {
+            text-align: center;
+        }
+
+        td {
+            text-align: center;
+        }
+
+        /* Ô họ tên căn trái */
+        td.name {
+            text-align: left;
+            padding-left: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>KẾT QUẢ HỌC TẬP</h2>
+
+    <table>
+
+        <tr class="header">
+            <th rowspan="2">Họ và tên<br>Học Sinh</th>
+            <th colspan="2">Năm Sinh</th>
+            <th rowspan="2">Điểm<br>TB</th>
+            <th rowspan="2">Xếp Loại</th>
+        </tr>
+
+        <tr class="header">
+            <th>Nam</th>
+            <th>Nữ</th>
+        </tr>
+
+        <tr>
+            <td class="name">Lê Thanh Xuân</td>
+            <td></td>
+            <td>1950</td>
+            <td>8.5</td>
+            <td>Giỏi</td>
+        </tr>
+
+        <tr>
+            <td class="name">Phan Thế Hạ</td>
+            <td>1985</td>
+            <td></td>
+            <td>6.5</td>
+            <td>Khá</td>
+        </tr>
+
+        <tr>
+            <td class="name">Trần Hoài Thu</td>
+            <td></td>
+            <td>1986</td>
+            <td>9.5</td>
+            <td>Xuất Sắc</td>
+        </tr>
+
+        <tr>
+            <td class="name">Trương Lưu Đông</td>
+            <td>1984</td>
+            <td></td>
+            <td>6.0</td>
+            <td>Trung Bình</td>
+        </tr>
+
+        <tr>
+            <td class="name">Lưu Thế Mạc</td>
+            <td>1985</td>
+            <td></td>
+            <td>4.5</td>
+            <td>Kém</td>
+        </tr>
+
+        <tr class="footer">
+            <td colspan="4" style="text-align:center; font-weight:bold;">
+                Tổng số học sinh đạt:
+            </td>
+            <td style="font-weight:bold;">4 Học sinh</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
